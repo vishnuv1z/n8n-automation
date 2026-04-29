@@ -38,7 +38,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"model\": \"gpt-4o-mini\",\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": \"Generate one unique viral Facebook post idea. Pick a random topic. Make it specific and different every time. One sentence only\"\n    }\n  ],\n  \"temperature\": 1.5\n}",
+        "jsonBody": "{\n  \"model\": \"gpt-4o-mini\",\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": \"Generate one unique viral Facebook post idea. Pick a random topic from: business, fitness, mindset, travel, food, technology, relationships, money, creativity, productivity. Make it specific and different every time. One sentence only.\"\n    }\n  ],\n  \"temperature\": 1.5\n}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequest",

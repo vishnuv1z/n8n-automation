@@ -121,7 +121,7 @@
             },
             {
               "name": "prompt",
-              "value": "==\"Create an image for a Facebook post. Bold, high-contrast design with relevant visuals. Include short punchy text overlaid on the image. No watermarks, no usermarks, no logos, no UI elements, no phone frames, no social media interface elements:\" + $node[\"Idea Generator\"].json[\"choices\"][0][\"message\"][\"content\"] + \". Style: minimal, high contrast, viral design.\""
+              "value": "={{\"Create a high-quality social media post image based on this idea:\\n\\n\" + $node[\"Idea Generator\"].json[\"choices\"][0][\"message\"][\"content\"] + \"\\n\\nCaption context:\\n\" + $node[\"Caption Generator\"].json[\"choices\"][0][\"message\"][\"content\"] + \"\\n\\nInstructions:\\n- The image must clearly represent the idea\\n- Add a short bold text overlay (max 6 words) summarizing the idea\\n- Make it visually eye-catching and relevant\\n- No logos, no watermarks, no UI elements\\n- Style: modern, minimal, high contrast, Instagram-friendly\\n- Ensure text is readable and centered\\n- Use a clean background with a single main subject\\n- Avoid clutter, focus on one concept\\n- Use bold typography with strong contrast\\n- The image must directly illustrate the main idea, not abstract art\"}}"
             },
             {
               "name": "size",
